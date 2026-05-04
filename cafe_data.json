@@ -1,0 +1,152 @@
+{
+  "cafe_name": "The Cozy Corner Cafe",
+  "tagline": "Where every cup tells a story",
+  "location": {
+    "address": "123 Main Street, Downtown",
+    "city": "Karachi",
+    "parking": "Free street parking available"
+  },
+  "contact": {
+    "phone": "555-123-4567",
+    "email": "info@cozycafe.com"
+  },
+  "hours": {
+    "monday_friday": "7:00 AM - 9:00 PM",
+    "saturday_sunday": "8:00 AM - 10:00 PM",
+    "holidays": "9:00 AM - 8:00 PM"
+  },
+  "menu": {
+    "hot_drinks": [
+      {
+        "name": "Espresso",
+        "price": 2.5,
+        "description": "Strong rich single shot"
+      },
+      {
+        "name": "Double Espresso",
+        "price": 3.5,
+        "description": "Double shot for extra kick"
+      },
+      {
+        "name": "Americano",
+        "price": 3.0,
+        "description": "Espresso with hot water"
+      },
+      {
+        "name": "Latte",
+        "price": 4.5,
+        "description": "Espresso with steamed milk"
+      },
+      {
+        "name": "Cappuccino",
+        "price": 4.0,
+        "description": "Espresso with foamed milk"
+      },
+      {
+        "name": "Flat White",
+        "price": 4.5,
+        "description": "Strong espresso with velvety milk"
+      },
+      {
+        "name": "Mocha",
+        "price": 5.0,
+        "description": "Espresso with chocolate and milk"
+      },
+      {
+        "name": "Hot Chocolate",
+        "price": 3.5,
+        "description": "Rich creamy chocolate"
+      },
+      {
+        "name": "Chai Latte",
+        "price": 4.0,
+        "description": "Spiced tea with steamed milk"
+      }
+    ],
+    "cold_drinks": [
+      {
+        "name": "Iced Latte",
+        "price": 5.0,
+        "description": "Chilled espresso with cold milk"
+      },
+      {
+        "name": "Cold Brew",
+        "price": 4.5,
+        "description": "12-hour slow brewed coffee"
+      },
+      {
+        "name": "Iced Americano",
+        "price": 3.5,
+        "description": "Chilled espresso with water"
+      },
+      {
+        "name": "Frappuccino",
+        "price": 5.5,
+        "description": "Blended iced coffee"
+      },
+      {
+        "name": "Fresh Lemonade",
+        "price": 3.5,
+        "description": "Freshly squeezed lemons"
+      }
+    ],
+    "food": [
+      {
+        "name": "Butter Croissant",
+        "price": 3.0,
+        "description": "Flaky French pastry"
+      },
+      {
+        "name": "Blueberry Muffin",
+        "price": 2.5,
+        "description": "Fresh baked daily"
+      },
+      {
+        "name": "Avocado Toast",
+        "price": 7.0,
+        "description": "Sourdough with avocado"
+      },
+      {
+        "name": "Club Sandwich",
+        "price": 8.0,
+        "description": "Triple decker with fries"
+      },
+      {
+        "name": "Caesar Salad",
+        "price": 8.5,
+        "description": "Fresh romaine with dressing"
+      },
+      {
+        "name": "Cheesecake",
+        "price": 4.5,
+        "description": "New York style slice"
+      },
+      {
+        "name": "Chocolate Brownie",
+        "price": 3.0,
+        "description": "Rich fudgy square"
+      }
+    ]
+  },
+  "wifi": {
+    "network": "CafeGuest",
+    "password": "coffee123"
+  },
+  "facilities": [
+    "Free WiFi",
+    "Indoor seating for 40",
+    "Outdoor patio",
+    "Power outlets",
+    "Pet friendly patio"
+  ],
+  "specialties": [
+    "Single origin pour-overs",
+    "House blend espresso",
+    "Seasonal specials"
+  ],
+  "policies": {
+    "reservations": "Walk-in only, no reservations needed",
+    "payment": "Cash and all major cards accepted",
+    "loyalty": "Buy 9 coffees get 1 free with our stamp card"
+  }
+}
