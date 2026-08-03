@@ -4,7 +4,14 @@ backgroundColor = "#0a0604"
 secondaryBackgroundColor = "#1e1005"
 textColor = "#f5e6c8"
 font = "serif"
- 
+
+[client]
+# Hides the Deploy button and the developer menu from visitors
+toolbarMode = "viewer"
+showErrorDetails = false
+
+[browser]
+gatherUsageStats = false
+
 [server]
 headless = true
-port = 8501

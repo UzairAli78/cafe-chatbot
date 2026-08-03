@@ -1,5 +1,5 @@
 {
-  "cafe_name": "The Cozy Corner Cafe",
+  "cafe_name": "Feane Cafe",
   "tagline": "Where every cup tells a story",
   "location": {
     "address": "123 Main Street, Downtown",
@@ -8,7 +8,7 @@
   },
   "contact": {
     "phone": "555-123-4567",
-    "email": "info@cozycafe.com"
+    "email": "info@feanecafe.com"
   },
   "hours": {
     "monday_friday": "7:00 AM - 9:00 PM",
